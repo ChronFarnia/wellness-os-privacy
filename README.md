@@ -1,1 +1,1 @@
-This repository holds only the privacy policy page for the Wellness OS private alpha. No code, no data.
+This repository holds only the privacy policy page for the Wellness OS private alpha, and a synthetic example program file that can be imported into the app to try its training screens. No code, no personal data.

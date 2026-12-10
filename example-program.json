@@ -1,0 +1,139 @@
+{
+  "schema": "wellness-os.program/1",
+  "name": "Synthetic imported program",
+  "rationale": "Synthetic. Written to try program import; it is not training advice.",
+  "method": "Synthetic. Two blocks of a repeating sequence, with a run and a climb placed around it.",
+  "author": "user",
+  "weeklyTarget": 3,
+  "preferredRestWeekdays": [7],
+  "exercises": [
+    {
+      "name": "Synthetic clean complex",
+      "pattern": "olympic",
+      "equipment": ["barbell"],
+      "regions": ["shoulder", "wrist", "lowerBack", "hip", "knee"],
+      "loadIncrementKg": 2.5
+    }
+  ],
+  "blocks": [
+    {
+      "name": "Synthetic base",
+      "weeks": 4,
+      "focus": "Synthetic",
+      "rationale": "Synthetic. Three sessions repeat in order.",
+      "cycles": 4,
+      "sequence": ["Day 1", "Day 2", "Day 3"],
+      "sessions": [
+        {
+          "title": "Day 1",
+          "intent": "Synthetic. Squat and press.",
+          "exercises": [
+            {
+              "exercise": "Back squat",
+              "why": "Synthetic: the main squat.",
+              "progression": "Synthetic: add a little when every set is easier than the target.",
+              "sets": [
+                { "kind": "warmup", "reps": 5, "load": { "kg": 40 } },
+                { "count": 3, "reps": 5, "load": { "rpe": 7 }, "restSeconds": 180 }
+              ]
+            },
+            {
+              "exercise": "bench-press",
+              "why": "Synthetic: the main press.",
+              "sets": [ { "count": 3, "reps": [6, 8], "load": { "lb": 135 }, "restSeconds": 120, "tempo": "3-1-1-0" } ]
+            }
+          ]
+        },
+        {
+          "title": "Day 2",
+          "intent": "Synthetic. The complex, then pulling.",
+          "exercises": [
+            {
+              "exercise": "Synthetic clean complex",
+              "why": "Synthetic: practice at a moderate load.",
+              "notes": "Synthetic note, shown as written.",
+              "sets": [ { "count": 4, "reps": 2, "load": { "percent": 70, "of": "synthetic best clean" } } ]
+            },
+            {
+              "exercise": "Pull-up",
+              "why": "Synthetic: vertical pulling.",
+              "superset": "A",
+              "sets": [ { "count": 3, "reps": 5, "load": "bodyweight" } ]
+            },
+            {
+              "exercise": "Plank",
+              "why": "Synthetic: trunk work.",
+              "superset": "A",
+              "sets": [ { "count": 3, "durationSeconds": 45, "restSeconds": 60 } ]
+            }
+          ]
+        },
+        {
+          "title": "Day 3",
+          "intent": "Synthetic. Deadlift.",
+          "exercises": [
+            {
+              "exercise": "Deadlift",
+              "why": "Synthetic: the main pull.",
+              "sets": [ { "count": 3, "reps": 3, "load": { "rir": 2 }, "restSeconds": 180 } ]
+            }
+          ]
+        },
+        {
+          "title": "Run",
+          "intent": "Synthetic. Easy running around the sequence.",
+          "exercises": [
+            {
+              "exercise": "easy-run",
+              "why": "Synthetic: easy aerobic work.",
+              "sets": [ { "durationSeconds": 1800, "heartRateZone": 2 } ]
+            }
+          ]
+        },
+        {
+          "title": "Climb (stand-in)",
+          "intent": "Synthetic. A stand-in for a climbing session.",
+          "exercises": [
+            {
+              "exercise": "Pull-up",
+              "why": "Synthetic stand-in for climbing.",
+              "sets": [ { "count": 3, "reps": 5, "load": "bodyweight" } ]
+            }
+          ]
+        }
+      ],
+      "companions": [
+        {
+          "session": "Run",
+          "perWeek": 2,
+          "preferences": [
+            { "strength": "avoid", "relation": "dayBefore", "sessions": ["Day 1", "Day 3"], "note": "Synthetic preference." }
+          ]
+        },
+        { "session": "Climb (stand-in)", "perWeek": 1 }
+      ]
+    },
+    {
+      "name": "Synthetic build",
+      "weeks": 4,
+      "focus": "Synthetic",
+      "sequence": ["Day 1", "Day 2"],
+      "sessions": [
+        {
+          "title": "Day 1",
+          "intent": "Synthetic. Squat.",
+          "exercises": [
+            { "exercise": "Back squat", "why": "Synthetic: the main squat.", "sets": [ { "count": 4, "reps": 4, "load": { "rpe": 8 } } ] }
+          ]
+        },
+        {
+          "title": "Day 2",
+          "intent": "Synthetic. Press.",
+          "exercises": [
+            { "exercise": "Bench press", "why": "Synthetic: the main press.", "sets": [ { "count": 4, "reps": 4, "load": { "rpe": 8 } } ] }
+          ]
+        }
+      ]
+    }
+  ]
+}
